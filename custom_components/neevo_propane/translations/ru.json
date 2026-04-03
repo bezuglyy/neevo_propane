@@ -1,0 +1,55 @@
+{
+  "title": "Neevo Пропан",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Способ входа",
+        "description": "Выбери, как подключаться к Neevo.",
+        "data": {
+          "auth_mode": "Авторизация"
+        }
+      },
+      "login": {
+        "title": "Вход по логину и паролю",
+        "description": "Введи логин и пароль от Neevo. Base64 токен будет создан автоматически.",
+        "data": {
+          "username": "Логин",
+          "password": "Пароль"
+        }
+      },
+      "token": {
+        "title": "Вход по токену",
+        "description": "Введи Base64 токен без слова 'Basic'.",
+        "data": {
+          "token": "Base64 токен"
+        }
+      },
+      "pick_device": {
+        "title": "Выбор устройства",
+        "description": "Выбери устройство",
+        "data": {
+          "device_id": "Устройство"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Не удалось подключиться к API",
+      "invalid_auth": "Неверный логин, пароль или токен",
+      "unknown": "Неизвестная ошибка"
+    },
+    "abort": {
+      "already_configured": "Это устройство уже добавлено"
+    },
+    "options": {
+      "step": {
+        "init": {
+          "title": "Опции",
+          "description": "Задай интервал опроса от {min_hours} до {max_hours} часов.",
+          "data": {
+            "scan_interval_hours": "Интервал опроса"
+          }
+        }
+      }
+    }
+  }
+}

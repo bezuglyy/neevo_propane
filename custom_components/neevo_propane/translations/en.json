@@ -1,0 +1,55 @@
+{
+  "title": "Neevo Propane",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Authentication method",
+        "description": "Choose how to connect to Neevo.",
+        "data": {
+          "auth_mode": "Authentication"
+        }
+      },
+      "login": {
+        "title": "Login and password",
+        "description": "Enter your Neevo username and password. The Base64 token will be generated automatically.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "token": {
+        "title": "Token login",
+        "description": "Enter Base64 token without the word 'Basic'.",
+        "data": {
+          "token": "Base64 token"
+        }
+      },
+      "pick_device": {
+        "title": "Pick Device",
+        "description": "Select the device",
+        "data": {
+          "device_id": "Device"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to API",
+      "invalid_auth": "Invalid username, password, or token",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This device is already configured"
+    },
+    "options": {
+      "step": {
+        "init": {
+          "title": "Options",
+          "description": "Set the polling interval from {min_hours} to {max_hours} hours.",
+          "data": {
+            "scan_interval_hours": "Polling interval"
+          }
+        }
+      }
+    }
+  }
+}
